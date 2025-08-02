@@ -1,0 +1,112 @@
+Build a responsive static portfolio website for a Cloud & Cybersecurity Enthusiast named Gaurav Kumar. The website should be clean, modern, and mobile-friendly. It must include a cloud-themed animated background, a day/night mode toggle, and the following structured sections:
+
+🧭 1. Navigation Bar (Sticky)
+Show full name: Gaurav Kumar
+
+Menu items: Home, About, Skills, Experience, Projects, Certifications, Education, Contact
+
+Include a toggle button (🌞/🌙) in the top-right corner to switch between light and dark themes using JavaScript or CSS variables.
+
+🎯 2. Hero Section (with cloud animation)
+Title: "Hi, I’m Gaurav — Cloud & Security Enthusiast"
+
+Subtitle: "AWS Cloud Practitioner | Tech-Savvy Fresher | Security-Aware Developer"
+
+CTA buttons:
+
+Download Resume (PDF)
+
+Connect on LinkedIn
+
+Background: Use subtle floating cloud animation (CSS/SVG/Canvas) for a cloud-tech vibe.
+
+👤 3. About Section
+Brief Intro:
+
+Motivated and tech-savvy fresher with a strong interest in IT infrastructure and cybersecurity. Skilled in AWS, automation, and security awareness. Eager to grow in the dynamic cloud ecosystem.
+
+Location: Dombivli, Maharashtra
+
+Email: gaurav9162212287@gmail.com
+
+LinkedIn: linkedin.com/in/gauravkumar-aws
+
+⚙️ 4. Skills Section (Grid Layout)
+Cloud: AWS (EC2, S3, Lambda, Route 53, IAM)
+
+Programming: Python, Flask, HTML, CSS, Bootstrap
+
+Databases: MySQL, DynamoDB
+
+Tools: GitHub, Ubuntu, Windows, Active Directory
+
+Security: User awareness, secure app development
+
+Soft Skills: Leadership, Communication, Event Management
+
+💼 5. Experience Section
+AWS Cloud Practitioner Intern – Magic Bus India Foundation (May 2025 – Present)
+
+Hands-on with AWS services and automation tools.
+
+Cyber Warrior Secretary – Quick Heal Foundation (Jul 2024 – Oct 2024)
+
+Led security awareness events in schools/colleges.
+
+Cyber Warrior Intern – Quick Heal Foundation (Oct 2023 – Dec 2023)
+
+Delivered internet safety workshops.
+
+🛠 6. Projects Section
+Magic Secure Toolkit
+
+Lightweight app (Flask + APIs) to validate suspicious URLs, IPs, Emails, DNS.
+
+Blood Bank Management System
+
+Django-based platform for donor management, blood inventory, and request tracking.
+
+📜 7. Certifications Section
+AWS Cloud Practitioner – Issued Jul 2025
+
+Implementing DevOps with AWS – Infosys Springboard
+
+Career Essentials in Generative AI – Microsoft + LinkedIn
+
+Career Essentials in System Administration – Microsoft + LinkedIn
+
+🎓 8. Education Section
+B.Sc. IT – Pragati College (2022–2025), CGPA 9.45
+
+HSC – GR Patil College (2022), 67%
+
+SSC – Gyan Vikas School (2020), 78%
+
+📞 9. Contact Section
+Simple form: Name, Email, Message
+
+Contact Info:
+
+Email: gaurav9162212287@gmail.com
+
+Phone: 9162212287
+
+LinkedIn: linkedin.com/in/gauravkumar-aws
+
+📌 10. Footer
+Copyright © Gaurav Kumar 2025
+
+Social icons (LinkedIn, GitHub)
+
+Theme toggle persists in footer too (optional)
+
+🎨 Design Instructions
+Theme: Light mode (default), with dark mode toggle (CSS classes or prefers-color-scheme)
+
+Fonts: Use Google Fonts like Inter or Roboto
+
+Cloud Background: Use CSS keyframes, SVG, or Canvas for animated clouds
+
+Use FontAwesome for icons
+
+Add scroll animations (e.g. AOS or custom fade-ins)
